@@ -5,7 +5,7 @@
 
 **ROLL NO: 212223220115**
 
-**DEPARTMENT: B.E CSE**
+**DEPARTMENT: B.TECH IT**
 
 ## Aim:
 
